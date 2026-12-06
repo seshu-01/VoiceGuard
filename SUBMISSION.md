@@ -4,7 +4,7 @@
 **Candidate:** Sashank Raju  
 **Institution & Roll Identifier:** VIT, Vellore | 23BCE0986  
 **GitHub Repository Link:** https://github.com/seshu-01/VoiceGuard.git
-**Target Commit Hash:** [FILL IN: exact 7–40 character SHA after final commit]  
+**Target Commit Hash:** 181355fb5d46b5bc3c2de86cec285ef2f0502b0e 
 **Submission date:** 06/12/2026
 
 ## 1. Problem Definition
